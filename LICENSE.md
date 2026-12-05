@@ -1,1 +1,4 @@
-do whatever as long as you pay me 10 US dollars. There is no restriction or condition as long as you pay me 10 US dollars.
+do whatever as long as you pay me 10 US dollars. 
+
+You can pay me through the link below:
+https://www.paypal.com/ncp/payment/8LZYV6WLLAGQ8
