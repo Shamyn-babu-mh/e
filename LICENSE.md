@@ -1,1 +1,1 @@
-do whatever. There is no restriction or condition. If you could pay me for whatever reasons, it would be nice.
+do whatever as long as you pay me 10 US dollars. There is no restriction or condition as long as you pay me 10 US dollars.
